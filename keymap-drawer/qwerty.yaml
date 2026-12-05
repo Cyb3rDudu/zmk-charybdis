@@ -120,7 +120,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Gui+Sft+ P
   - R CLK
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
