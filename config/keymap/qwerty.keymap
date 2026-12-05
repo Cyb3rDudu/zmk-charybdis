@@ -73,7 +73,7 @@
                 &trans          &kp LA(LG(LEFT))  &kp LC(LA(LG(SPACE)))  &kp LA(LG(RIGHT))  &trans     &kp LG(LS(V))
 
                 &trans          &trans       &trans       &trans       &trans           &trans
-                &trans          &trans       &trans       &trans       &trans           &trans
+                &trans          &trans       &trans       &trans       &trans           &kp LG(LS(P))
 
                 &mkp RCLK       &trans       &trans
                 &trans          &trans
