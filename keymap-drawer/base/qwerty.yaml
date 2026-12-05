@@ -166,7 +166,7 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  - LALT
+  - RALT
   - LGUI
   SNIPE:
   - {t: F1, type: held}
